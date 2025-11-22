@@ -1,0 +1,7 @@
+{
+  "name": "NutriSpectra",
+  "description": "AI-powered nutrition tracking with image recognition, biometric analysis, and smart dashboards.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
